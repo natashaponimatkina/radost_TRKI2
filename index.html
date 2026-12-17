@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Радость — А. П. Чехов · ТРКИ-2</title>
+<style>
+  :root {
+    --bg: #fff3bf;
+    --card: #ffe066;
+    --ink: #2d2d2d;
+    --accent: #ff6b6b;
+    --b2line: #1971c2;
+    --popup-bg: #ffffff;
+    --good: #51cf66;
+    --warn: #ff922b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "PT Serif", Georgia, serif;
+    background: linear-gradient(135deg, var(--bg), #fff9c4 60%, #ffecb3);
+    color: var(--ink);
+    line-height: 1.65;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 {
+    font-size: 2.4rem;
+    text-align: center;
+    color: #d6336c;
+    text-shadow: 2px 2px 0 #ffe066;
+    letter-spacing: 1px;
+    margin: 6px 0 26px;
+  }
+  .card {
+    background: var(--card);
+    border: 3px solid #f7b733;
+    border-radius: 18px;
+    padding: 22px 26px;
+    margin: 22px 0;
+    box-shadow: 6px 6px 0 #f0a500;
+  }
+  p { margin: 14px 0; text-align: justify; font-size: 1.08rem; }
+  .b2 {
+    border-bottom: 3px dashed var(--b2line);
+    background: #e7f3ff;
+    padding: 0 2px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background .15s;
+  }
+  .b2:hover, .b2:focus { background: #cde8ff; outline: none; }
+  #popup {
+    position: fixed;
+    z-index: 50;
+    display: none;
+    max-width: 92vw;
+    text-align: center;
+    font-size: 1.02rem;
+    background: var(--popup-bg);
+    border: 3px solid var(--accent);
+    border-radius: 14px;
+    padding: 12px 18px;
+    box-shadow: 0 10px 24px rgba(0,0,0,.35);
+  }
+  #popup .en { color: #1971c2; font-weight: 700; }
+  h2 {
+    color: #d6336c;
+    border-left: 8px solid var(--accent);
+    padding-left: 12px;
+    margin-top: 34px;
+  }
+  .ex { margin: 14px 0; }
+  .ex label { font-weight: 700; }
+  .ex input, .ex select {
+    font: inherit; padding: 8px 10px; border: 2px solid #f7b733;
+    border-radius: 10px; background: #fffdf5; width: 100%;
+  }
+  button {
+    font: inherit; font-weight: 700; color: white;
+    background: linear-gradient(180deg, #ff922b, var(--accent));
+    border: none; border-radius: 10px; padding: 10px 18px;
+    cursor: pointer; margin: 6px 4px 6px 0;
+    box-shadow: 3px 3px 0 #c94f6b;
+  }
+  button:hover { filter: brightness(1.08); }
+  .ans { margin-top: 8px; font-weight: 700; }
+  .ok { color: var(--good); } .no { color: var(--warn); }
+  .hint { font-size: .92rem; color: #6c757d; }
+  .score { font-size: 1.3rem; font-weight: 800; color: #d6336c; }
+  .tbl { width: 100%; border-collapse: collapse; margin: 10px 0; }
+  .tbl th, .tbl td { border: 2px solid #f7b733; padding: 8px 10px; text-align: left; }
+  .tbl th { background: #ffe066; }
+  footer { text-align: center; margin-top: 40px; color: #8a6d3b; font-size: .9rem; }
+  @media (max-width: 560px) {
+    h1 { font-size: 1.8rem; }
+    .card { padding: 16px 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Радость</h1>
+
+  <p>Было двенадцать часов ночи.</p>
+
+  <p>Митя Кулдаров, <span class="b2" data-en="excited" tabindex="0" role="button">возбужденный</span>, <span class="b2" data-en="dishevelled" tabindex="0" role="button">взъерошенный</span>, влетел в квартиру своих родителей и быстро заходил по всем комнатам. Родители уже ложились спать. Сестра лежала в постели и дочитывала последнюю страничку романа. Братья-гимназисты спали.</p>
+
+  <p>— Откуда ты? — удивились родители. — Что с тобой?</p>
+
+  <p>— Ох, не спрашивайте! Я никак не ожидал! Нет, я никак не ожидал! Это... это даже <span class="b2" data-en="incredibly" tabindex="0" role="button">невероятно</span>!</p>
+
+  <p>Митя захохотал и сел в кресло, будучи не в силах держаться на ногах от <span class="b2" data-en="happiness" tabindex="0" role="button">счастья</span>.</p>
+
+  <p>— Это <span class="b2" data-en="incredibly" tabindex="0" role="button">невероятно</span>! Вы не можете себе представить! Вы поглядите!</p>
+
+  <p>Сестра спрыгнула с постели и, накинув на себя одеяло, подошла к брату. Гимназисты проснулись.</p>
+
+  <p>— Что с тобой? На тебе лица нет!</p>
+
+  <p>— Это я от радости, мамаша! Ведь теперь меня знает вся Россия! Вся! Раньше только вы одни знали, что на этом свете <span class="b2" data-en="to exist" tabindex="0" role="button">существует</span> коллежский регистратор Дмитрий Кулдаров, а теперь вся Россия знает об этом! Мамаша! О, господи!</p>
+
+  <p>Митя вскочил, побегал по всем комнатам и опять сел.</p>
+
+  <p>— Да что такое случилось? Говори толком!</p>
+
+  <p>— Вы живете, как дикие звери, газет не читаете, не обращаете никакого внимания на <span class="b2" data-en="publicity / openness" tabindex="0" role="button">гласность</span>, а в газетах так много <span class="b2" data-en="remarkable" tabindex="0" role="button">замечательного</span>! Ежели что случится, сейчас всё известно, ничего не укроется! Как я счастлив! О, господи! Ведь только про знаменитых людей в газетах печатают, а тут взяли да про меня напечатали!</p>
+
+  <p>— Что ты? Где?</p>
+
+  <p>Папаша <span class="b2" data-en="turned pale" tabindex="0" role="button">побледнел</span>. Мамаша взглянула на образ и <span class="b2" data-en="crossed herself" tabindex="0" role="button">перекрестилась</span>. Гимназисты вскочили и, как были, в одних коротких ночных сорочках, подошли к своему старшему брату.</p>
+
+  <p>— Да-с! Про меня напечатали! Теперь обо мне вся Россия знает! Вы, мамаша, спрячьте этот нумер на память! Будем читать иногда. Поглядите!</p>
+
+  <p>Митя вытащил из кармана нумер газеты, подал отцу и ткнул пальцем в место, обведенное синим карандашом.</p>
+
+  <p>— Читайте!</p>
+
+  <p>Отец надел очки.</p>
+
+  <p>— Читайте же!</p>
+
+  <p>Мамаша взглянула на образ и <span class="b2" data-en="crossed herself" tabindex="0" role="button">перекрестилась</span>. Папаша кашлянул и начал читать:</p>
+
+  <p>«29-го декабря, в одиннадцать часов вечера, коллежский регистратор Дмитрий Кулдаров...</p>
+
+  <p>— Видите, видите? Дальше!</p>
+
+  <p>...коллежский регистратор Дмитрий Кулдаров, выходя из портерной, что на Малой Бронной, в доме Козихина, и находясь в нетрезвом состоянии...</p>
+
+  <p>— Это я с Семеном Петровичем... Всё до тонкостей описано! Продолжайте! Дальше! Слушайте!</p>
+
+  <p>...и находясь в нетрезвом состоянии, поскользнулся и упал под лошадь стоявшего здесь извозчика, крестьянина дер. Дурыкиной, Юхновского уезда, Ивана Дротова. Испуганная лошадь, перешагнув через Кулдарова и протащив через него сани с находившимся в них второй гильдии московским купцом Степаном Луковым, помчалась по улице и была задержана дворниками. Кулдаров, вначале находясь в бесчувственном состоянии, был отведен в полицейский участок и <span class="b2" data-en="examined (officially)" tabindex="0" role="button">освидетельствован</span> врачом. Удар, который он получил по затылку...</p>
+
+  <p>— Это я об оглоблю, папаша. Дальше! Вы дальше читайте!</p>
+
+  <p>...который он получил по затылку, отнесен к легким. О случившемся составлен <span class="b2" data-en="protocol / report" tabindex="0" role="button">протокол</span>. Потерпевшему подана медицинская помощь»...</p>
+
+  <p>— Велели затылок холодной водой примачивать. Читали теперь? А? То-то вот! Теперь по всей России пошло! Дайте сюда!</p>
+
+  <p>Митя схватил газету, сложил ее и сунул в карман.</p>
+
+  <p>— Побегу к Макаровым, им покажу... Надо еще Иваницким показать, Наталии Ивановне, Анисиму Васильичу... Побегу! Прощайте!</p>
+
+  <p>Митя надел фуражку с кокардой и, <span class="b2" data-en="triumphant" tabindex="0" role="button">торжествующий</span>, <span class="b2" data-en="joyful" tabindex="0" role="button">радостный</span>, выбежал на улицу.</p>
+
+  <div class="card">
+    <h2>Как работать с текстом</h2>
+    <p>Нажми на подчёркнутые слова — появится карточка с переводом на <span class="en">английский</span>. Нажми ещё раз или нажми мимо — карточка закроется. Слова уровня <b>B2 (ТРКИ-2)</b> подчёркнуты синим пунктиром.</p>
+  </div>
+
+  <div class="card">
+    <h2>Упражнение 1. Лексика — что значит слово?</h2>
+    <div class="ex">
+      <label>1. «взъерошенный» — это:</label>
+      <select id="q1">
+        <option value="">— выберите —</option>
+        <option value="a">спокойный и причёсанный</option>
+        <option value="b">растрёпанный, с взлохмаченными волосами</option>
+        <option value="c">одетый в новую форму</option>
+      </select>
+      <div class="ans" id="a1"></div>
+    </div>
+    <div class="ex">
+      <label>2. «гласность» в тексте — это:</label>
+      <select id="q2">
+        <option value="">— выберите —</option>
+        <option value="a">громкий голос</option>
+        <option value="b">то, что напечатано в газетах, становится известно всем</option>
+        <option value="c">секретность</option>
+      </select>
+      <div class="ans" id="a2"></div>
+    </div>
+    <div class="ex">
+      <label>3. «освидетельствован врачом» — значит:</label>
+      <select id="q3">
+        <option value="">— выберите —</option>
+        <option value="a">осмотрен и проверен врачом</option>
+        <option value="b">приглашён на чай</option>
+        <option value="c">отправлен домой без осмотра</option>
+      </select>
+      <div class="ans" id="a3"></div>
+    </div>
+    <button onclick="checkVocab()">Проверить лексику</button>
+    <div class="ans" id="scoreV"></div>
+  </div>
+
+  <div class="card">
+    <h2>Упражнение 2. Грамматика — форма слова</h2>
+    <div class="ex">
+      <label>1. «Митя … в кресло» (past, сесть). Вставь глагол:</label>
+      <input id="g1" placeholder="сел / села / сели">
+      <div class="ans" id="ag1"></div>
+    </div>
+    <div class="ex">
+      <label>2. «Родители … спать» (past, ложиться). Вставь глагол:</label>
+      <input id="g2" placeholder="ложился / ложилась / ложились">
+      <div class="ans" id="ag2"></div>
+    </div>
+    <div class="ex">
+      <label>3. «Гимназисты … и подошли» (past, вскочить). Вставь глагол:</label>
+      <input id="g3" placeholder="вскочил / вскочила / вскочили">
+      <div class="ans" id="ag3"></div>
+    </div>
+    <div class="ex">
+      <label>4. «… от радости» — какой падеж после «от»?</label>
+      <select id="g4">
+        <option value="">— выберите —</option>
+        <option value="a">именительный</option>
+        <option value="b">родительный</option>
+        <option value="c">винительный</option>
+      </select>
+      <div class="ans" id="ag4"></div>
+    </div>
+    <button onclick="checkGrammar()">Проверить грамматику</button>
+    <div class="ans" id="scoreG"></div>
+  </div>
+
+  <div class="card">
+    <h2>Упражнение 3. Понимание текста</h2>
+    <div class="ex">
+      <label>1. Почему Митя радуется?</label>
+      <select id="c1">
+        <option value="">— выберите —</option>
+        <option value="a">он получил повышение по службе</option>
+        <option value="b">о нём напечатали в газете, и теперь «вся Россия знает»</option>
+        <option value="c">он выиграл деньги в лотерею</option>
+      </select>
+      <div class="ans" id="ac1"></div>
+    </div>
+    <div class="ex">
+      <label>2. Что на самом деле случилось с Митей?</label>
+      <select id="c2">
+        <option value="">— выберите —</option>
+        <option value="a">он спас ребёнка из-под лошади</option>
+        <option value="b">он, будучи нетрезв, упал под лошадь извозчика</option>
+        <option value="c">он сам написал заметку о себе</option>
+      </select>
+      <div class="ans" id="ac2"></div>
+    </div>
+    <div class="ex">
+      <label>3. Почему рассказ смешной? Главная причина:</label>
+      <select id="c3">
+        <option value="">— выберите —</option>
+        <option value="a">Митя падает смешно</option>
+        <option value="b">позорную заметку он читает как почётную — радость и событие расходятся</option>
+        <option value="c">у него смешная фамилия</option>
+      </select>
+      <div class="ans" id="ac3"></div>
+    </div>
+    <div class="ex">
+      <label>4. «Вы живёте, как дикие звери, газет не читаете» — что Митя хочет сказать?</label>
+      <select id="c4">
+        <option value="">— выберите —</option>
+        <option value="a">родители — звери</option>
+        <option value="b">они не следят за газетами и не знают, что о нём написали</option>
+        <option value="c">в газетах пишут про зверей</option>
+      </select>
+      <div class="ans" id="ac4"></div>
+    </div>
+    <button onclick="checkComp()">Проверить понимание</button>
+    <div class="ans" id="scoreC"></div>
+  </div>
+
+  <div class="card">
+    <h2>Упражнение 4. Таблица — что в тексте, а чего нет</h2>
+    <p class="hint">Отметь: есть в рассказе (✓) или нет (✗). Потом нажми «Проверить».</p>
+    <table class="tbl" id="t4">
+      <tr><th>Утверждение</th><th>Есть / Нет</th></tr>
+      <tr><td>Митя пришёл домой днём</td><td><select><option value="">—</option><option value="y">✓</option><option value="n">✗</option></select></td></tr>
+      <tr><td>Заметка в газете про падение под лошадь</td><td><select><option value="">—</option><option value="y">✓</option><option value="n">✗</option></select></td></tr>
+      <tr><td>Митя стыдится и прячется</td><td><select><option value="">—</option><option value="y">✓</option><option value="n">✗</option></select></td></tr>
+      <tr><td>Отец читает заметку вслух</td><td><select><option value="">—</option><option value="y">✓</option><option value="n">✗</option></select></td></tr>
+    </table>
+    <button onclick="checkTable()">Проверить таблицу</button>
+    <div class="ans" id="scoreT"></div>
+  </div>
+
+  <footer>«Радость» — А. П. Чехов · учебный лист для ТРКИ-2 (B2) · без номеров страниц</footer>
+</div>
+
+<div id="popup"></div>
+
+<script>
+  var popup = document.getElementById('popup');
+  var openSpan = null;
+
+  document.querySelectorAll('.b2').forEach(function (span) {
+    span.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (openSpan === span) { closePopup(); return; }
+      closePopup();
+      openSpan = span;
+      popup.innerHTML = '<div class="en">🇬🇧 ' + span.dataset.en + '</div>' +
+                        '<div class="hint" style="margin-top:6px">нажми ещё раз — закрыть</div>';
+      popup.style.display = 'block';
+      var r = span.getBoundingClientRect();
+      popup.style.left = (r.left + window.scrollX) + 'px';
+      popup.style.top = (r.bottom + window.scrollY + 6) + 'px';
+      popup.style.transform = 'translate(0,0)';
+    });
+  });
+
+  document.addEventListener('click', function () { closePopup(); });
+
+  function closePopup() {
+    popup.style.display = 'none';
+    openSpan = null;
+  }
+
+  function setAns(id, ok, msg) {
+    var el = document.getElementById(id);
+    el.textContent = msg;
+    el.className = 'ans ' + (ok ? 'ok' : 'no');
+  }
+
+  function checkVocab() {
+    var map = { q1: 'b', q2: 'b', q3: 'a' };
+    var ok = 0;
+    var texts = {
+      q1: ['спокойный', 'растрёпанный ✓', 'в новой форме'],
+      q2: ['громкий голос', 'известно всем ✓', 'секретность'],
+      q3: ['осмотрен врачом ✓', 'на чай', 'без осмотра']
+    };
+    for (var k in map) {
+      var v = document.getElementById(k).value;
+      var right = v === map[k];
+      if (right) ok++;
+      var idx = v ? (v === 'a' ? 0 : v === 'b' ? 1 : 2) : -1;
+      var txt = idx >= 0 ? texts[k][idx] : '—';
+      setAns('a' + k.slice(1), right, k + ': ' + txt);
+    }
+    document.getElementById('scoreV').textContent = 'Лексика: ' + ok + ' из 3';
+    document.getElementById('scoreV').className = 'score';
+  }
+
+  function checkGrammar() {
+    var g1 = document.getElementById('g1').value.trim().toLowerCase();
+    var g2 = document.getElementById('g2').value.trim().toLowerCase();
+    var g3 = document.getElementById('g3').value.trim().toLowerCase();
+    var g4 = document.getElementById('g4').value;
+    var ok = (g1==='сел'?1:0)+(g2==='ложились'?1:0)+(g3==='вскочили'?1:0)+(g4==='b'?1:0);
+    setAns('ag1', g1==='сел', '«сел» — ' + (g1==='сел' ? '✓' : 'нужно «сел»'));
+    setAns('ag2', g2==='ложились', '«ложились» — ' + (g2==='ложились' ? '✓' : 'нужно «ложились» (мн.ч.)'));
+    setAns('ag3', g3==='вскочили', '«вскочили» — ' + (g3==='вскочили' ? '✓' : 'нужно «вскочили» (мн.ч.)'));
+    setAns('ag4', g4==='b', 'родительный падеж — «от радости»' + (g4==='b' ? ' ✓' : ''));
+    document.getElementById('scoreG').textContent = 'Грамматика: ' + ok + ' из 4';
+    document.getElementById('scoreG').className = 'score';
+  }
+
+  function checkComp() {
+    var map = { c1: 'b', c2: 'b', c3: 'b', c4: 'b' };
+    var ok = 0;
+    for (var k in map) {
+      var v = document.getElementById(k).value;
+      var right = v === map[k];
+      if (right) ok++;
+      setAns('a' + k.slice(1), right, right ? '✓ верно' : '✗ попробуй ещё');
+    }
+    document.getElementById('scoreC').textContent = 'Понимание: ' + ok + ' из 4';
+    document.getElementById('scoreC').className = 'score';
+  }
+
+  function checkTable() {
+    var rows = document.querySelectorAll('#t4 tr');
+    var key = ['n', 'y', 'n', 'y'];
+    var ok = 0;
+    for (var i = 0; i < 4; i++) {
+      var sel = rows[i+1].querySelector('select');
+      var v = sel ? sel.value : '';
+      if (v === key[i]) ok++;
+    }
+    document.getElementById('scoreT').textContent = 'Таблица: ' + ok + ' из 4' +
+      (ok === 4 ? ' ✓' : ' — «днём ✗», «заметка ✓», «стыдится ✗», «читает вслух ✓»');
+    document.getElementById('scoreT').className = 'score';
+  }
+</script>
+</body>
+</html>
